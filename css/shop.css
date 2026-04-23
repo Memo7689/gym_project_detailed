@@ -1,0 +1,118 @@
+/* Shop page */
+.page-head {
+    padding: 4rem 0 2rem;
+    background: linear-gradient(180deg, #000, var(--bg));
+    text-align: center
+}
+
+.page-head p {
+    color: var(--muted);
+    margin-top: .5rem
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: 2rem;
+    justify-content: center
+}
+
+.chip {
+    background: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    padding: .5rem 1rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: .85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all .2s
+}
+
+.chip:hover {
+    color: #fff
+}
+
+.chip.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent)
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem
+}
+
+.p-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .2s, border-color .2s
+}
+
+.p-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent)
+}
+
+.p-card a.p-img {
+    display: block;
+    overflow: hidden
+}
+
+.p-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform .3s
+}
+
+.p-card a.p-img:hover img {
+    transform: scale(1.05)
+}
+
+.p-card-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1
+}
+
+.p-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: .4rem
+}
+
+.p-card .cat {
+    color: var(--muted);
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: .6rem
+}
+
+.p-card .price {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 1rem
+}
+
+.p-card .actions {
+    margin-top: auto;
+    display: flex;
+    gap: .5rem
+}
+
+.p-card .actions .btn {
+    flex: 1;
+    padding: .6rem;
+    font-size: .8rem
+}

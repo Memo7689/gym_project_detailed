@@ -1,0 +1,265 @@
+/* ===== Membership page ===== */
+.billing-toggle {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  margin-bottom: 2.5rem
+}
+
+.bill-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: .6rem 1.4rem;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: .9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all .2s
+}
+
+.bill-btn:hover {
+  color: #fff
+}
+
+.bill-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent)
+}
+
+.bill-btn .save {
+  background: #000;
+  color: var(--accent);
+  font-size: .7rem;
+  padding: .15rem .5rem;
+  border-radius: 999px;
+  margin-left: .4rem
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem
+}
+
+@media (max-width:860px) {
+  .plans {
+    grid-template-columns: 1fr
+  }
+}
+
+.plan-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  position: relative;
+  transition: transform .25s ease, border-color .25s
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent)
+}
+
+.plan-card.featured {
+  border-color: var(--accent);
+  background: linear-gradient(180deg, rgba(220, 38, 38, .08), var(--surface))
+}
+
+.plan-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: #fff;
+  padding: .25rem .9rem;
+  border-radius: 999px;
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700
+}
+
+.plan-name {
+  font-family: 'Impact', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase
+}
+
+.plan-price {
+  font-size: 3rem;
+  font-family: 'Impact', sans-serif;
+  color: var(--accent);
+  margin: .5rem 0 0
+}
+
+.plan-price .currency {
+  font-size: 1.2rem;
+  vertical-align: top;
+  margin-right: 2px
+}
+
+.plan-price .period {
+  font-size: .85rem;
+  color: var(--muted);
+  font-family: inherit;
+  margin-left: 4px
+}
+
+.plan-tag {
+  color: var(--muted);
+  font-size: .85rem;
+  margin-bottom: 1.25rem
+}
+
+.plan-features {
+  list-style: none;
+  text-align: left;
+  margin: 1.25rem 0;
+  display: grid;
+  gap: .6rem
+}
+
+.plan-features li {
+  padding-left: 1.5rem;
+  position: relative;
+  font-size: .9rem;
+  color: #ddd
+}
+
+.plan-features li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700
+}
+
+.plan-features li.off {
+  color: #666
+}
+
+.plan-features li.off::before {
+  content: "✕";
+  color: #444
+}
+
+.plan-cta {
+  display: block;
+  width: 100%;
+  padding: .85rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: background .2s
+}
+
+.plan-cta:hover {
+  background: var(--accent-2)
+}
+
+.plan-card:not(.featured) .plan-cta {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent)
+}
+
+.plan-card:not(.featured) .plan-cta:hover {
+  background: var(--accent);
+  color: #fff
+}
+
+/* Compare table */
+.compare {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden
+}
+
+.compare th, .compare td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  font-size: .9rem
+}
+
+.compare th {
+  background: #000;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: .8rem
+}
+
+.compare td:first-child, .compare th:first-child {
+  text-align: left;
+  color: #fff
+}
+
+.compare tr:last-child td {
+  border-bottom: none
+}
+
+/* FAQ */
+.faq {
+  display: grid;
+  gap: .75rem;
+  margin-top: 1.5rem;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto
+}
+
+.faq details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  transition: background .2s
+}
+
+.faq details[open] {
+  background: #161616
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #fff;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center
+}
+
+.faq summary::after {
+  content: "+";
+  color: var(--accent);
+  font-size: 1.4rem;
+  transition: transform .2s
+}
+
+.faq details[open] summary::after {
+  transform: rotate(45deg)
+}
+
+.faq p {
+  margin-top: .75rem;
+  color: var(--muted);
+  font-size: .9rem
+}

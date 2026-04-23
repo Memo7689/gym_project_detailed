@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership — IronBeast</title>
+  <meta name="description"
+    content="IronBeast Gym membership plans: Basic, Beast and Elite. Pick the plan that matches your goals." />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/membership.css" />
+</head>
+
+<body>
+  <nav class="nav" id="site-nav"></nav>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Choose Your <span class="text-accent">Plan</span></h1>
+      <p>No contracts. No fluff. Cancel anytime. Just iron.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="billing-toggle">
+        <button id="bill-monthly" class="bill-btn active">Monthly</button>
+        <button id="bill-yearly" class="bill-btn">Yearly <span class="save">Save 20%</span></button>
+      </div>
+
+      <div class="plans" id="plans"></div>
+    </div>
+  </section>
+
+  <section class="section dark-band">
+    <div class="container">
+      <h2>What's <span class="text-accent">Included</span></h2>
+      <table class="compare">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Basic</th>
+            <th>Beast</th>
+            <th>Elite</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Gym floor 24/7</td>
+            <td>✓</td>
+            <td>✓</td>
+            <td>✓</td>
+          </tr>
+          <tr>
+            <td>Group classes</td>
+            <td>—</td>
+            <td>✓</td>
+            <td>✓</td>
+          </tr>
+          <tr>
+            <td>1-on-1 coaching</td>
+            <td>—</td>
+            <td>2/mo</td>
+            <td>Unlimited</td>
+          </tr>
+          <tr>
+            <td>Nutrition plan</td>
+            <td>—</td>
+            <td>Basic</td>
+            <td>Custom</td>
+          </tr>
+          <tr>
+            <td>Recovery zone (sauna, ice)</td>
+            <td>—</td>
+            <td>—</td>
+            <td>✓</td>
+          </tr>
+          <tr>
+            <td>Guest passes</td>
+            <td>—</td>
+            <td>2/mo</td>
+            <td>5/mo</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Frequently <span class="text-accent">Asked</span></h2>
+      <div class="faq">
+        <details>
+          <summary>Is there a contract?</summary>
+          <p>No. All plans are month-to-month and you can cancel anytime from your account.</p>
+        </details>
+        <details>
+          <summary>Can I freeze my membership?</summary>
+          <p>Yes — Beast and Elite members can freeze for up to 2 months per year at no cost.</p>
+        </details>
+        <details>
+          <summary>Do you offer student discounts?</summary>
+          <p>Students get 15% off any plan with a valid ID.</p>
+        </details>
+        <details>
+          <summary>What's your refund policy?</summary>
+          <p>If you cancel within 7 days of joining and haven't used the gym, we'll refund you in full.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="site-footer"></footer>
+  <script src="js/auth-gate.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/membership.js"></script>
+</body>
+
+</html>

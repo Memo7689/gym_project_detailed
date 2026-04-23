@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — IronBeast</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/signup.css" />
+</head>
+
+<body>
+  <nav class="nav" id="site-nav"></nav>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <h1>Join the <span class="text-accent">Pack</span></h1>
+      <p class="auth-sub">Create your IronBeast account in seconds.</p>
+      <form id="signup-form" novalidate>
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input class="input" type="text" id="name" required />
+          <div class="form-error" id="name-err"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" type="email" id="email" required />
+          <div class="form-error" id="email-err"></div>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" type="password" id="password" required />
+          <div class="form-error" id="password-err"></div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+        <p class="auth-foot">Already have an account? <a href="signin.html">Sign in</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/auth-gate.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+
+</html>

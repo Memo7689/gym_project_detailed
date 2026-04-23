@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — IronBeast</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+  <nav class="nav" id="site-nav"></nav>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Get In <span class="text-accent">Touch</span></h1>
+      <p>Questions, feedback, or ready to start? Drop us a line.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <aside class="contact-info">
+        <h3>Visit</h3>
+        <p>123 Iron Street<br />Strength District, City</p>
+        <h3>Call</h3>
+        <p>(555) 123-4567</p>
+        <h3>Email</h3>
+        <p>hello@ironbeast.gym</p>
+        <h3>Hours</h3>
+        <p>Members: 24/7<br />Reception: 8am – 9pm</p>
+      </aside>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input class="input" type="text" id="name" required />
+          <div class="form-error" id="name-err"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input class="input" type="email" id="email" required />
+          <div class="form-error" id="email-err"></div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea class="input" id="message" rows="6" required></textarea>
+          <div class="form-error" id="message-err"></div>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+  <script src="js/auth-gate.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

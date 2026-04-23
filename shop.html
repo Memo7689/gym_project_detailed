@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — IronBeast</title>
+  <meta name="description" content="Premium gym gear, supplements, and apparel from IronBeast." />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/shop.css" />
+</head>
+
+<body>
+  <nav class="nav" id="site-nav"></nav>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>The <span class="text-accent">Shop</span></h1>
+      <p>Gear that performs. Built for the grind.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">All</button>
+        <button class="chip" data-cat="supplements">Supplements</button>
+        <button class="chip" data-cat="equipment">Equipment</button>
+        <button class="chip" data-cat="apparel">Apparel</button>
+        <button class="chip" data-cat="accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </div>
+  </section>
+
+  <footer id="site-footer"></footer>
+  <script src="js/auth-gate.js"></script>
+  <script src="js/base.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+/* ===== Signin page ===== */
+.auth-wrap {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.25rem
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    box-shadow: var(--shadow)
+}
+
+.auth-card h1 {
+    font-size: 2rem;
+    margin-bottom: .5rem
+}
+
+.auth-sub {
+    color: var(--muted);
+    margin-bottom: 1.5rem
+}
+
+.auth-foot {
+    text-align: center;
+    margin-top: 1.25rem;
+    color: var(--muted);
+    font-size: .9rem
+}
+
+.auth-foot a {
+    color: var(--accent);
+    font-weight: 600
+}

@@ -1,0 +1,88 @@
+/* ===== Team page styles ===== */
+.page-head {
+  padding: 4rem 0 2rem;
+  background: linear-gradient(180deg, #1a0000 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border)
+}
+
+.page-head .kicker {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  font-size: .9rem
+}
+
+.page-head .lead {
+  color: #d4d4d4;
+  max-width: 620px;
+  margin-top: 1rem
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem
+}
+
+.coach-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform .25s, border-color .25s;
+}
+
+.coach-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent)
+}
+
+.coach-photo {
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  background: #000
+}
+
+.coach-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s, filter .3s;
+  filter: grayscale(.2)
+}
+
+.coach-card:hover .coach-photo img {
+  transform: scale(1.05);
+  filter: grayscale(0)
+}
+
+.coach-body {
+  padding: 1.25rem
+}
+
+.coach-body h3 {
+  margin-bottom: .25rem
+}
+
+.coach-role {
+  color: var(--accent);
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: .6rem
+}
+
+.coach-body p {
+  color: var(--muted);
+  font-size: .92rem
+}
+
+.join-band {
+  background: var(--surface)
+}
